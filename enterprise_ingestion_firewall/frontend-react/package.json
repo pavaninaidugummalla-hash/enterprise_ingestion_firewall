@@ -1,9 +1,5 @@
 {
-<<<<<<< HEAD
-  "name": "ai-assistant-frontend",
-=======
   "name": "enterprise-ingestion-firewall-frontend",
->>>>>>> fbc3a8a (Added React frontend and conversation management)
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -16,20 +12,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-<<<<<<< HEAD
-    "lucide-react": "0.460.0",
-    "react": "18.3.1",
-    "react-dom": "18.3.1",
-    "react-markdown": "9.0.1",
-    "react-router-dom": "6.28.0",
-    "remark-gfm": "4.0.0"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "4.3.4",
-    "vite": "5.4.11"
-  }
-}
-=======
     "lucide-react": "^0.468.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
@@ -42,4 +24,3 @@
     "vite": "^6.0.1"
   }
 }
->>>>>>> fbc3a8a (Added React frontend and conversation management)
