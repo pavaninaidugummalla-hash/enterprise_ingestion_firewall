@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Frontend (React + Vite)
 
 The **Indigo.ai** web app: a landing page and a chat workspace, built with **React** and **Vite** in plain **JavaScript**. It talks to the FastAPI backend in `../backend`.
@@ -136,3 +137,43 @@ Deploy the backend to Render first. The full guide is in the [root README](../RE
 | `npm` is not recognized | Install Node.js from https://nodejs.org, then reopen the terminal |
 | Port 5173 in use | Another Vite server is running. Stop it with `Ctrl + C`, or use the URL Vite prints |
 | Where are the intent details? | Click the chart icon in the top bar to open **Message Insights** |
+=======
+# React + Vite frontend
+
+This dashboard connects to the FastAPI backend through Vite's local proxy.
+Install Node.js 18 or newer before running it.
+
+## Run locally
+
+In PowerShell, start the backend in one terminal:
+
+```powershell
+cd backend
+.\.venv\Scripts\Activate.ps1
+python -m uvicorn app.main:app --reload --port 8001
+```
+
+In a second terminal, start the frontend:
+
+```powershell
+cd frontend-react
+npm.cmd install
+npm.cmd run dev
+```
+
+Open the URL Vite prints (normally `http://127.0.0.1:5173`). The Vite proxy
+forwards `/api`, `/health`, and `/docs` to `http://127.0.0.1:8001`.
+
+To use a different backend address, set `API_PROXY_TARGET` before starting
+Vite, or configure `VITE_API_URL` in a local `.env` file for a production
+build. See `.env.example`.
+
+## Production build
+
+```powershell
+npm.cmd run build
+npm.cmd run preview
+```
+
+Use the `.cmd` commands in PowerShell if its execution policy blocks `npm.ps1`.
+>>>>>>> fbc3a8a (Added React frontend and conversation management)
